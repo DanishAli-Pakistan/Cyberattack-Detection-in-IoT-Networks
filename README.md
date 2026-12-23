@@ -1,5 +1,5 @@
 # Cyberattack-Detection-in-IoT-Networks
-Dataset Link: https://www.kaggle.com/datasets/zara2099/smartcity-cybersecurity-iot-dataset
+Dataset Link: (https://www.kaggle.com/datasets/arnobbhowmik/ton-iot-network-dataset)
 Model used: XGBoost Model, Logistic Regression Model, Random Forest model, SVM model, Meta Model (Proposed Model with Explainable AI)
 Description:
 This research aims to develop an intelligent and explainable cybersecurity framework for detecting cyberattacks in Internet of Things (IoT) networks. The proposed framework uses the TON-IoT network traffic dataset to identify normal network activities and different types of malicious attacks. It employs five machine learning algorithms: XGBoost, Logistic Regression, Stochastic Gradient Descent (SGD), Random Forest, and Linear Support Vector Machine (SVM). Instead of relying on a single classifier, the framework combines their predictions through a stacking-based meta-learning approach, where a Logistic Regression model acts as the meta-classifier to learn from the outputs of the individual models and produce the final classification.
